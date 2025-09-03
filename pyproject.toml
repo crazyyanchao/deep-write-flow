@@ -5,6 +5,8 @@ description = "DeepWriteFlow"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
+    "crewai>=0.134.0",
+    "json-repair>=0.50.0",
 ]
 
 [build-system]

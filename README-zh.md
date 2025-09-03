@@ -1,13 +1,10 @@
-# deep-write-flow
-Intelligent Writing Editor and Progressive Writing | 智能写作编排器和渐进式写作
-
-# 🧠 DeepResearch - 智能深度研究系统
+# 🧠 DeepWriteFlow - 智能深度研究系统
 
 一个基于 CrewAI Flow 的端到端深度研究系统，集成了**智能写作编排器**和**渐进式写作**功能，能够自动化完成从问题分解到最终报告生成的全流程。
 
 ## 🚀 核心特性
 
-### 🎯 智能写作编排器 (NEW!)
+### 🎯 智能写作编排器
 - **知识片段化管理**: 自动将搜索结果转化为200-500字的原子化知识片段
 - **渐进式写作**: 不等待所有研究完成，有足够片段即可开始写作章节
 - **并行章节创作**: 多个章节可以同时进行写作，提高效率
@@ -64,7 +61,7 @@ Intelligent Writing Editor and Progressive Writing | 智能写作编排器和渐
 ## 📦 安装与配置
 
 ### 1. 环境要求
-- Python 3.8+
+- Python 3.11+
 - CrewAI 最新版本
 - 相关API密钥配置
 
@@ -286,6 +283,11 @@ git clone <repository>
 cd deepresearch
 pip install -r requirements.txt
 python test_workflow.py  # 运行测试验证环境
+```
+
+```bash
+# -q 参数值为用户问题，-s 参数值为结果保存位置
+uv run deep-write-flow -q "人形机器人在公共服务领域中的应用前景" -s 'D:\workspace\ai-agent\deep-write-flow\data'
 ```
 
 ### 调试技巧
