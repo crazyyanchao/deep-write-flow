@@ -1,0 +1,23 @@
+[project]
+name = "deep-write-flow"
+version = "0.1.0"
+description = "DeepWriteFlow"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+dev-dependencies = ["pyright>=1.1.389"]
+
+[tool.hatch.build.targets.wheel]
+packages = [
+    "src/write_flow"
+]
+
+[project.scripts]
+deep-write-flow = "write_flow:main"
